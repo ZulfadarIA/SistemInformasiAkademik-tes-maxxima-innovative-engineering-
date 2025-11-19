@@ -28,8 +28,8 @@ import androidx.compose.ui.text.input.TextFieldValue
 import androidx.compose.ui.unit.dp
 
 @Composable
-fun MatpelScreen(viewModel: AkademikViewModel) {
-    val list by viewModel.matpel.collectAsState()
+fun MatpelScreen(vm: AkademikViewModel) {
+    val list by vm.matpel.collectAsState()
     var showAdd by remember { mutableStateOf(false) }
 
 
@@ -47,7 +47,7 @@ fun MatpelScreen(viewModel: AkademikViewModel) {
 
     if (showAdd) {
         AddMatpelDialog(onDismiss = { showAdd = false }) { nama ->
-            viewModel.tambahMatpel(nama)
+            vm.tambahMatpel(nama)
             showAdd = false
         }
     }

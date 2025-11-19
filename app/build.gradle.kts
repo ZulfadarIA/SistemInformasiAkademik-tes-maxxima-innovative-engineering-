@@ -79,4 +79,3 @@ dependencies {
     debugImplementation(libs.androidx.compose.ui.test.manifest)
 }
 
-private fun DependencyHandlerScope.kapt(string: String) {}
